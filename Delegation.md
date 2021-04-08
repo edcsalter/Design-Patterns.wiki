@@ -1,0 +1,1 @@
+* enables an object to use another "helper" object to provide data or preform a task rather than do it itself
